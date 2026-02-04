@@ -1,0 +1,5 @@
+{
+  "name": "SecureAlert",
+  "description": "A secure notification management system with self-destructing messages, urgent countdowns, and validity management.",
+  "requestFramePermissions": []
+}
